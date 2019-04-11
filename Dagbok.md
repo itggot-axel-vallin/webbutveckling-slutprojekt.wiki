@@ -1,3 +1,7 @@
+## Lektion 19/04/11
+
+Idag blev jag klar med index sidan till mobile och behöver bara bilder, nästa lektion ska jag sikta på att fixa klart en helt annan sida
+
 ## Lektion 19/04/04
 
 Idag började jag med projektet, jag har en hyffsat tydlig bild på vad jag ska göra, jag skissade lite, och började lite på att skriva kod. Jobbade rätt så bra hela lektionen, så är nöjd med dagens lektion. 
