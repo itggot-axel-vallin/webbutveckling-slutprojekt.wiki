@@ -1,3 +1,11 @@
+## Lektion 19/04/25
+
+Idag blev jag klar med nav menyn och javascripten som tillhör, mycket nöjd
+
+Allt gick väl bra, jobbade inte så jätte effektivt bara
+
+Det som gick dåligt var som sagt att jag inte jobbade jätte effektivt
+
 ## Lektion 19/04/11
 
 Idag blev jag klar med index sidan till mobile och behöver bara bilder, nästa lektion ska jag sikta på att fixa klart en helt annan sida
