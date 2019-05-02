@@ -1,3 +1,7 @@
+## Lektion 19/05/02
+
+Idag jobbade jag välidgt dåligt, det som jag skulle göra idag måste jag istället börja med nu i veckan för att ligga i fas och för att hinna med.
+
 ## Lektion 19/04/25
 
 Idag blev jag klar med nav menyn och javascripten som tillhör, mycket nöjd
