@@ -1,3 +1,7 @@
+## Inlämningsdagen
+
+Idag gjorde jag klart allting, jag gjorde det på cirka 4 timmar, alla sidor förutom index och en halvfärdig shop gjordes idag. Jag blev väldigt nöjd med resultaten och gillar hur sidan ser ut och hur den fungerar.
+
 ## Lektion 19/05/02
 
 Idag jobbade jag välidgt dåligt, det som jag skulle göra idag måste jag istället börja med nu i veckan för att ligga i fas och för att hinna med.
